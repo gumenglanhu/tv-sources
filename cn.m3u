@@ -475,6 +475,104 @@ http://74.91.26.218:82/live/cctv14hd.m3u8
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道❶" tvg-id="CCTV6.cn@HD",CCTV-6 (1080p)
 http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 x-src="wanyuan" group-title="🇨🇳央卫视频道❶",CCTV-16 奥林匹克 4K
+https://stream1.freetv.fun/cctv164k-1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV1.png" group-title="🇨🇳央卫视频道❶",CCTV1
+http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV1.png" group-title="🇨🇳央卫视频道❶",CCTV1
+http://175.8.28.207:9999/tsfile/live/0001_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV2.png" group-title="🇨🇳央卫视频道❶",CCTV2
+http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV2.png" group-title="🇨🇳央卫视频道❶",CCTV2
+http://175.8.28.207:9999/tsfile/live/0002_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV3" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV3.png" group-title="🇨🇳央卫视频道❶",CCTV3
+http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV3" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV3.png" group-title="🇨🇳央卫视频道❶",CCTV3
+http://175.8.28.207:9999/tsfile/live/0003_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV4" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4.png" group-title="🇨🇳央卫视频道❶",CCTV4
+http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV4" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4.png" group-title="🇨🇳央卫视频道❶",CCTV4
+http://175.8.28.207:9999/tsfile/live/0004_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="🇨🇳央卫视频道❶",CCTV5
+http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV5" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV5.png" group-title="🇨🇳央卫视频道❶",CCTV5
+http://175.8.28.207:9999/tsfile/live/0005_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV6" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV6.png" group-title="🇨🇳央卫视频道❶",CCTV6
+http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV6" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV6.png" group-title="🇨🇳央卫视频道❶",CCTV6
+http://175.8.28.207:9999/tsfile/live/0006_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV7" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV7.png" group-title="🇨🇳央卫视频道❶",CCTV7
+http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV7" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV7.png" group-title="🇨🇳央卫视频道❶",CCTV7
+http://175.8.28.207:9999/tsfile/live/0007_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV8" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV8.png" group-title="🇨🇳央卫视频道❶",CCTV8
+http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV8" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV8.png" group-title="🇨🇳央卫视频道❶",CCTV8
+http://175.8.28.207:9999/tsfile/live/0008_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV9" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV9.png" group-title="🇨🇳央卫视频道❶",CCTV9
+http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV9" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV9.png" group-title="🇨🇳央卫视频道❶",CCTV9
+http://175.8.28.207:9999/tsfile/live/0009_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV10" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV10.png" group-title="🇨🇳央卫视频道❶",CCTV10
+http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV10" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV10.png" group-title="🇨🇳央卫视频道❶",CCTV10
+http://175.8.28.207:9999/tsfile/live/0010_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="🇨🇳央卫视频道❶",CCTV11
+http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="🇨🇳央卫视频道❶",CCTV11
+http://175.8.28.207:9999/tsfile/live/0011_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="🇨🇳央卫视频道❶",CCTV12
+http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="🇨🇳央卫视频道❶",CCTV12
+http://175.8.28.207:9999/tsfile/live/0012_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV13" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV13.png" group-title="🇨🇳央卫视频道❶",CCTV13
+http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV13" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV13.png" group-title="🇨🇳央卫视频道❶",CCTV13
+http://175.8.28.207:9999/tsfile/live/0013_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV14" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV14.png" group-title="🇨🇳央卫视频道❶",CCTV14
+http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV14" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV14.png" group-title="🇨🇳央卫视频道❶",CCTV14
+http://175.8.28.207:9999/tsfile/live/0014_1.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV15" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV15.png" group-title="🇨🇳央卫视频道❶",CCTV15
+http://p.ytelc.com/169l/0/cctv.php?id=cctv15
+#EXTINF:-1 x-src="wanyuan" tvg-name="北京卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/北京卫视.png" group-title="🇨🇳央卫视频道❶",北京卫视
+http://iptv.huuc.edu.cn/hls/btv1hd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="湖南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/湖南卫视.png" group-title="🇨🇳央卫视频道❶",湖南卫视
+http://iptv.huuc.edu.cn/hls/hunanhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="浙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/浙江卫视.png" group-title="🇨🇳央卫视频道❶",浙江卫视
+http://iptv.huuc.edu.cn/hls/zjhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="江苏卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江苏卫视.png" group-title="🇨🇳央卫视频道❶",江苏卫视
+http://iptv.huuc.edu.cn/hls/jshd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="东方卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/东方卫视.png" group-title="🇨🇳央卫视频道❶",东方卫视
+http://iptv.huuc.edu.cn/hls/dfhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="广东卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广东卫视.png" group-title="🇨🇳央卫视频道❶",广东卫视
+http://iptv.huuc.edu.cn/hls/gdhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="深圳卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/深圳卫视.png" group-title="🇨🇳央卫视频道❶",深圳卫视
+http://iptv.huuc.edu.cn/hls/szhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="天津卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/天津卫视.png" group-title="🇨🇳央卫视频道❶",天津卫视
+http://iptv.huuc.edu.cn/hls/tjhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="河北卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/河北卫视.png" group-title="🇨🇳央卫视频道❶",河北卫视
+http://iptv.huuc.edu.cn/hls/hebhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="安徽卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/安徽卫视.png" group-title="🇨🇳央卫视频道❶",安徽卫视
+http://iptv.huuc.edu.cn/hls/ahhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="东南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/东南卫视.png" group-title="🇨🇳央卫视频道❶",东南卫视
+http://iptv.huuc.edu.cn/hls/dnhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/黑龙江卫视.png" group-title="🇨🇳央卫视频道❶",黑龙江卫视
+http://iptv.huuc.edu.cn/hls/hljhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="湖北卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/湖北卫视.png" group-title="🇨🇳央卫视频道❶",湖北卫视
+http://iptv.huuc.edu.cn/hls/hbhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="江西卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江西卫视.png" group-title="🇨🇳央卫视频道❶",江西卫视
+http://iptv.huuc.edu.cn/hls/jxhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="辽宁卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/辽宁卫视.png" group-title="🇨🇳央卫视频道❶",辽宁卫视
+http://iptv.huuc.edu.cn/hls/lnhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="山东卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/山东卫视.png" group-title="🇨🇳央卫视频道❶",山东卫视
+http://iptv.huuc.edu.cn/hls/sdhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="四川卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/四川卫视.png" group-title="🇨🇳央卫视频道❶",四川卫视
+http://iptv.huuc.edu.cn/hls/schd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="重庆卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/重庆卫视.png" group-title="🇨🇳央卫视频道❶",重庆卫视
+http://iptv.huuc.edu.cn/hls/cqhd.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="CCTV4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="🇨🇳央卫视频道❶",CCTV-4K
+http://www.tszhgjj.cn:7000/rtp/239.253.93.134:6631
 #EXTINF:-1 tvg-name="广东4K超高清" group-title="🇨🇳广东频道",广东4K超高清
 http://47.99.202.156:8018/daili/gdtvs3.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="广东体育" group-title="🇨🇳广东频道",广东体育
@@ -615,6 +713,8 @@ https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
 #EXTINF:-1 tvg-id="邗江频道" tvg-name="邗江频道" source-ids="xt:yangzhou" catchup="none" group-title="🇨🇳江苏频道",邗江频道
 https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
+#EXTINF:-1 x-src="wanyuan" group-title="🇨🇳江苏频道",江苏频道-UHD
+http://liveshowbak2.kan0512.com/ksz-norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-name="中华特产" group-title="🇨🇳北京频道",中华特产
 http://47.99.202.156:8018/daili/zhtc.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="中国国际少儿电视台" group-title="🇨🇳北京频道",中国国际少儿电视台
@@ -637,6 +737,8 @@ http://47.99.202.156:8018/daili/btvkk.m3u8?v=1111vvw&line=0
 http://47.99.202.156:8018/daili/btv4.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="北京文艺" group-title="🇨🇳北京频道",北京文艺
 http://47.99.202.156:8018/daili/btv2.m3u8?v=1111vvw&line=0
+#EXTINF:-1 x-src="wanyuan" tvg-name="北京新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/北京新闻.png" group-title="🇨🇳北京频道",北京新闻
+http://iptv.huuc.edu.cn/hls/btv9hd.m3u8
 #EXTINF:-1 tvg-name="北京新闻" group-title="🇨🇳北京频道",北京新闻
 http://47.99.202.156:8018/daili/btv9.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="北京生活" group-title="🇨🇳北京频道",北京生活
@@ -659,6 +761,8 @@ http://47.99.202.156:8018/daili/shylhd.m3u8?v=1111vvw&line=0
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2/index.m3u8
 #EXTINF:-1 tvg-name="金色学堂" group-title="🇨🇳上海频道",金色学堂
 http://47.99.202.156:8018/daili/jspd.m3u8?v=1111vvw&line=0
+#EXTINF:-1 x-src="wanyuan" tvg-name="上海纪实" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/上海纪实.png" group-title="🇨🇳上海频道",上海纪实
+http://iptv.huuc.edu.cn/hls/docuchina.m3u8
 #EXTINF:-1 tvg-name="合肥教育法制" group-title="🇨🇳安徽频道",合肥教育法制
 http://47.99.202.156:8018/daili/ahhftv4.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="合肥新闻" group-title="🇨🇳安徽频道",合肥新闻
@@ -857,6 +961,8 @@ http://47.99.202.156:8018/daili/sdjnyd.m3u8?v=1111vvw&line=0
 http://47.99.202.156:8018/daili/sdjnds.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="济南鲁中" group-title="🇨🇳山东频道",济南鲁中
 http://47.99.202.156:8018/daili/sdlwtv1.m3u8?v=1111vvw&line=0
+#EXTINF:-1 x-src="wanyuan" tvg-name="山东教育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/山东教育.png" group-title="🇨🇳山东频道",山东教育
+http://iptv.huuc.edu.cn/hls/sdetv.m3u8
 #EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" source-ids="xt:ningde" catchup="none" group-title="🇨🇳福建频道",宁德文化旅游
 https://live.0593tv.cn/live/d1znvar7tabf.m3u8
 #EXTINF:-1 group-title="🇨🇳福建频道",德化电视台
@@ -1427,6 +1533,22 @@ https://video10.qtv.com.cn/sxt1/manifest.m3u8
 https://video10.qtv.com.cn/sxt3/manifest.m3u8
 #EXTINF:-1 tvg-id="胶宁高架银川西路口" tvg-name="胶宁高架银川西路口" tvg-logo="" source-ids="xt:qtv" catchup="none" group-title="✅收藏",胶宁高架银川西路口
 https://video10.qtv.com.cn/sxt2/manifest.m3u8
+#EXTINF:-1 x-src="wanyuan" group-title="其他",华数-4K
+http://127.0.0.1:35455/itv/6000000003000004748.m3u8?cdn=wasusyt
+#EXTINF:-1 x-src="wanyuan" group-title="其他",纯享-4K
+http://127.0.0.1:35455/itv/1000000004000011651.m3u8?cdn=ystenlive
+#EXTINF:-1 x-src="wanyuan" group-title="其他",Loupe 4K
+https://d2dw21aq0j0l5c.cloudfront.net/playlist_3840x2160.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-id="AngelTV.in@Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="其他",Angel TV Chinese (720p)
+https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-name="金鹰纪实" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/金鹰纪实.png" group-title="其他",金鹰纪实
+http://iptv.huuc.edu.cn/hls/gedocu.m3u8
+#EXTINF:-1 x-src="wanyuan" tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="其他",凤凰中文高清
+http://221.7.175.154:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 x-src="wanyuan" tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="其他",凤凰资讯高清
+http://221.7.175.154:85/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 x-src="wanyuan" tvg-id="2025年春晚" tvg-name="2025年春晚" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/春晚.png" group-title="其他",2025年春晚 4K
+https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E7%86%8A%E7%8C%AB%E9%A2%91%E9%81%9301%E9%AB%98%E6%B8%85.png" group-title="♻️待复活",熊猫频道01高清
 http://8.137.121.66:20241/609158151
 #EXTINF:-1 x-orig-group="🇨🇳河南频道" group-title="♻️待复活",洛阳文旅

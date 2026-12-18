@@ -53,8 +53,6 @@ https://live.adultiptv.net/russian.m3u8?PlaylistM3UCL
 https://live.adultiptv.net/teen.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="🔞成人频道" tvg-id="940" tvg-name="Threesome" tvg-logo="https://cdn.m3u.cl/logo/940_Threesome.png", Threesome | US
 https://live.adultiptv.net/threesome.m3u8?PlaylistM3UCL
-#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="A3BIKINI - USA (+18) | HD"  group-title="🔞成人频道",A3BIKINI - USA (+18) | HD
-https://vcnbikininetwork.teleosmedia.com/stream/bikininetwork/a3bikini/seglist_720p.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Adult IPTV Big Tits
 http://live.redtraffic.xyz/bigtits.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Adult IPTV Cuckold
@@ -143,12 +141,6 @@ http://212.102.38.45/live/test_desire_hd_hevc/playlist.m3u8
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Dorcel TV HD
 http://212.102.38.45/live/test_dorcel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Dorcel XXX
-http://85.11.144.9:50999/105
-#EXTINF:-1 group-title="🔞成人频道",Erota HD
-http://85.11.144.9:50999/31
-#EXTINF:-1 group-title="🔞成人频道",Erox
-http://85.11.144.9:50999/26
 #EXTINF:-1 group-title="🔞成人频道",Erox HD
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Erox HD
@@ -159,14 +151,8 @@ http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
 http://212.102.38.45/live/test_eroxxx_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Extasy
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Extasy
-http://85.11.144.9:50999/43
 #EXTINF:-1 group-title="🔞成人频道",Extasy HD
 http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8
-#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV  - USA (+18) | HD"  group-title="🔞成人频道",FASHION TV - USA (+18) | HD
-https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/playlist.m3u8
-#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV MIDNIGHT SECRETS  - USA (+18) | HD"  group-title="🔞成人频道",FASHION TV MIDNIGHT SECRETS - USA (+18) | HD
-https://fash1043.cloudycdn.services/slive/ftv_midnite_secrets_adaptive.smil/chunklist_b1300000_t64MzYwcA==.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Fetish" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Fetish
 http://cdn.adultiptv.net/fetish.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gangbang" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Gangbang
@@ -175,22 +161,14 @@ http://cdn.adultiptv.net/gangbang.m3u8
 http://cdn.adultiptv.net/gay.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hardcore" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Hardcore
 http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Hustler TV
-https://176.116.105.82/Hustler/index.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Hustler TV HD
-http://85.11.144.9:50999/30
 #EXTINF:-1 tvg-id="" tvg-name="Interracial" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:0 group-title="🔞成人频道" tvg-id="3194" tvg-logo="http://epg.it999.ru/img/3194.png" tvg-rec="0",Japan HDV
-http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6225/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Latina" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Latina
 http://cdn.adultiptv.net/latina.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Leo HD
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lesbian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
-#EXTINF:0 group-title="🔞成人频道" tvg-id="3199" tvg-logo="http://epg.it999.ru/img/3199.png" tvg-rec="0",Little Asians HD
-http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6230/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Live Cams" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Live Cams
 http://cdn.adultiptv.net/livecams.m3u8
 #EXTINF:0, tvg-logo="https://vivaespaña.tv/user/live-tv/miamitv-latino/31" tvg-name="MIAMI TV - USA (+18) | HD"  group-title="🔞成人频道",MIAMI TV - USA (+18) | HD
@@ -289,22 +267,12 @@ https://live.mycamtv.com/young.m3u8
 https://adultiptv.net/livecams/stream.php?id=sc_153140903
 #EXTINF:-1 tvg-id="" tvg-name="POV" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",POV
 http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Penthouse Gold HD
-http://178.23.88.55/Playboy/index.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Playboy
-http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
-#EXTINF:0, tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREBiSUXjULWkg9ugs9mSztJg9uuUd3g9QCgHjl1ttF2kgi9CollR2tN6aXMczPlMl_0To&usqp=CAU" tvg-name="Playboy (+18) | HD"  group-title="🔞成人频道",Playboy (+18) | HD
-https://edge3.prepro.cvattv.com.ar/live/vod/Playboy/SA_Live_WebVTT_FTA/Playboy.m3u8
 #EXTINF:-1,Playlist group-title="🔞成人频道" update: 2026-11-11 05:46:38
 https://live.mycamtv.com/milf.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pornstar" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Pornstar
 http://cdn.adultiptv.net/pornstar.m3u8
 #EXTINF:-1 group-title="🔞成人频道",Reality Kings HD
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Reality Kings TV
-http://85.11.144.9:50999/36
-#EXTINF:-1 group-title="🔞成人频道",Redlight HD
-http://85.11.144.9:50999/39
 #EXTINF:-1 tvg-id="" tvg-name="Rough" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Rough
 http://cdn.adultiptv.net/rough.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Russian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Russian
@@ -315,10 +283,6 @@ http://cdn.adultiptv.net/teen.m3u8
 http://live.adultiptv.net/teen.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Threesome" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",Threesome
 http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:0,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Old_Canal_Venus_logo.svg/2560px-Old_Canal_Venus_logo.svg.png" tvg-name="VENUS - USA (+18) | HD"  group-title="🔞成人频道",VENUS - USA (+18) | HD
-https://edge4-sl.cvattv.com.ar/live/c6eds/Venus/SA_SAGEMCOM/Venus.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Vivid TV Europe
-http://85.11.144.9:50999/41
 #EXTINF:0,XXX group-title="🔞成人频道" Anal
 https://fasterwebtv.com/anal.m3u8
 #EXTINF:0,XXX group-title="🔞成人频道" Anal
@@ -415,13 +379,49 @@ http://play.iptvxxx.net/teen.m3u8
 https://fasterwebtv.com/threesome.m3u8
 #EXTINF:0,XXX group-title="🔞成人频道" Threesome
 http://play.iptvxxx.net/threesome.m3u8
-#EXTINF:-1 group-title="🔞成人频道",XY Max
-http://79.124.21.250:8199/play/DiemaSport/index.m3u8
-#EXTINF:-1 group-title="🔞成人频道",XY Mix HD
-http://85.11.144.9:50999/101
-#EXTINF:-1 group-title="🔞成人频道",XY Plus HD
-http://85.11.144.9:50999/103
-#EXTINF:-1 group-title="🔞成人频道",hot 1
-http://85.11.144.9:50999/34
 #EXTINF:-1 group-title="🔞成人频道",Кино 18+
 https://autopilot.catcast.tv/content/40381/index.m3u8
+#EXTINF:0, x-orig-group="🔞成人频道" tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="A3BIKINI - USA (+18) | HD"  group-title="♻️待复活",A3BIKINI - USA (+18) | HD
+https://vcnbikininetwork.teleosmedia.com/stream/bikininetwork/a3bikini/seglist_720p.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Dorcel XXX
+http://85.11.144.9:50999/105
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Erota HD
+http://85.11.144.9:50999/31
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Erox
+http://85.11.144.9:50999/26
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Extasy
+http://85.11.144.9:50999/43
+#EXTINF:0, x-orig-group="🔞成人频道" tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV  - USA (+18) | HD"  group-title="♻️待复活",FASHION TV - USA (+18) | HD
+https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/playlist.m3u8
+#EXTINF:0, x-orig-group="🔞成人频道" tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV MIDNIGHT SECRETS  - USA (+18) | HD"  group-title="♻️待复活",FASHION TV MIDNIGHT SECRETS - USA (+18) | HD
+https://fash1043.cloudycdn.services/slive/ftv_midnite_secrets_adaptive.smil/chunklist_b1300000_t64MzYwcA==.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Hustler TV
+https://176.116.105.82/Hustler/index.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Hustler TV HD
+http://85.11.144.9:50999/30
+#EXTINF:0 x-orig-group="🔞成人频道" group-title="♻️待复活" tvg-id="3194" tvg-logo="http://epg.it999.ru/img/3194.png" tvg-rec="0",Japan HDV
+http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6225/index.m3u8
+#EXTINF:0 x-orig-group="🔞成人频道" group-title="♻️待复活" tvg-id="3199" tvg-logo="http://epg.it999.ru/img/3199.png" tvg-rec="0",Little Asians HD
+http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6230/index.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Penthouse Gold HD
+http://178.23.88.55/Playboy/index.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Playboy
+http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
+#EXTINF:0, x-orig-group="🔞成人频道" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREBiSUXjULWkg9ugs9mSztJg9uuUd3g9QCgHjl1ttF2kgi9CollR2tN6aXMczPlMl_0To&usqp=CAU" tvg-name="Playboy (+18) | HD"  group-title="♻️待复活",Playboy (+18) | HD
+https://edge3.prepro.cvattv.com.ar/live/vod/Playboy/SA_Live_WebVTT_FTA/Playboy.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Reality Kings TV
+http://85.11.144.9:50999/36
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Redlight HD
+http://85.11.144.9:50999/39
+#EXTINF:0,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Old_Canal_Venus_logo.svg/2560px-Old_Canal_Venus_logo.svg.png" x-orig-group="🔞成人频道" tvg-name="VENUS - USA (+18) | HD"  group-title="♻️待复活",VENUS - USA (+18) | HD
+https://edge4-sl.cvattv.com.ar/live/c6eds/Venus/SA_SAGEMCOM/Venus.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Vivid TV Europe
+http://85.11.144.9:50999/41
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",XY Max
+http://79.124.21.250:8199/play/DiemaSport/index.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",XY Mix HD
+http://85.11.144.9:50999/101
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",XY Plus HD
+http://85.11.144.9:50999/103
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",hot 1
+http://85.11.144.9:50999/34

@@ -54,6 +54,13 @@ def probe(url):
     return False
 
 def main():
+    # Harvest 445569 confirmed-HD channels first (same 8h workflow;
+    # workflow file itself cannot be pushed by the GitHub App).
+    try:
+        import harvest
+        harvest.main()
+    except Exception as e:
+        print(f"harvest failed, probing anyway: {e}")
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     per_file = {}
     all_entries = []

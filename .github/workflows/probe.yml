@@ -1,7 +1,7 @@
 name: probe-streams
 on:
   schedule:
-    - cron: "30 2 * * *"
+    - cron: "30 */8 * * *"
   workflow_dispatch:
 permissions:
   contents: write

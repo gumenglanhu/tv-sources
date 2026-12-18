@@ -1,0 +1,507 @@
+#EXTM3U
+#EXTINF:-1 group-title="国内·卫视",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="国内·卫视",浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-logo="" group-title="国内·体育",纬来体育
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+#EXTINF:-1 group-title="国内·香港",耀才财经
+https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
+#EXTINF:-1 group-title="国内·文旅",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 group-title="国内·国际",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1 group-title="国内·国际",France 24 Français
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="国内·国际",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="国内·文旅",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 group-title="国内·台湾",大立电视台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州社会经济
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州电影娱乐
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 group-title="国内·江苏",苏州4K
+https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
+#EXTINF:-1 group-title="国内·福建",德化电视台
+https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+#EXTINF:-1 group-title="国内·青海",西宁新闻综合
+https://liveout.xntv.tv/a65jur/96iln2.m3u8
+#EXTINF:-1 group-title="国内·青海" catchup="none",格尔木新闻综合
+https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
+#EXTINF:-1 group-title="国内·青海" catchup="none",海东综合频道
+https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
+#EXTINF:-1 group-title="国内·河南",洛阳新闻综合
+https://live.lytv.com.cn/live/LYTV1.m3u8
+#EXTINF:-1 group-title="国内·河南",洛阳科教
+https://live.lytv.com.cn/live/LYTV2.m3u8
+#EXTINF:-1 group-title="国内·河南",洛阳文旅
+https://live.lytv.com.cn/live/LYTV3.m3u8
+#EXTINF:-1 group-title="国外·体育",Sky Racing 1
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+#EXTINF:-1 group-title="国外·体育",Sky Racing 2
+https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
+#EXTINF:-1 group-title="国外·体育",World of Freesports
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/1080p-en/index.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·体育",FUEL TV
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
+#EXTINF:-1 group-title="国外·体育",FloRacing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 group-title="国外·体育",SportsGrid
+https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="国外·体育",ACCDN
+https://raycom-accdn-firetv.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 group-title="国外·体育",Pac-12 Insider
+https://pac12-firetv.amagi.tv/1080p-en-cc/index.m3u8
+#EXTINF:-1 group-title="国外·体育",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/168x168.png?type=color_onBlack" group-title="国外·体育",beIN Sports Xtra
+https://bein-xtra-bein.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·体育",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/akiralereal/iptv@main/logo-remote/Tennis%20Channel%20International.png" group-title="国外·体育",Tennis Channel International
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·体育",MTRSPT1
+https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",FashionTV Paris L'Original
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Global Fashion Channel
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·娱乐时尚",Qello Concerts
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Totalmusic Concerts
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·娱乐时尚",Wipeout Xtra
+https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Graham Norton
+https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Mystery TV
+https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Estrella TV
+https://estrellatv-oando.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·娱乐时尚",MovieSphere
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Rai Italia
+https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Rai World Premium
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1 group-title="国外·娱乐时尚",Mediaset Italia
+https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+#EXTINF:-1 group-title="国外·文旅",History Hit
+https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·文旅",Terra Mater WILD
+https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 group-title="国外·文旅",Court TV
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+#EXTINF:-1 group-title="国外·文旅",Documentary+
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="国外·文旅",InTravel
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·文旅",NASA+
+https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·文旅",Gusto TV
+https://dbrb49pjoymg4.cloudfront.net/10001/99991328/hls/playlist.m3u8?ads.xumo_channelId=99991328
+#EXTINF:-1 group-title="国外·国际",NEWS1
+https://server1.streamssl.com/stream/news1_mid.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·国际",France 24 Español
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·国际",Thai PBS
+https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
+#EXTINF:-1 group-title="国外·国际",Bloomberg TV Asia
+https://www.bloomberg.com/media-manifest/streams/asia.m3u8
+#EXTINF:-1 group-title="国外·国际",Bloomberg TV Europe
+https://www.bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 group-title="国外·国际",Bloomberg TV US
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·国际",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·国际",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="国外·国际",Al Jazeera English
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 x-top-first="1" group-title="国外·韩国",Arirang
+https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
+#EXTINF:-1 group-title="成人" tvg-id="913" tvg-name="Miami TV Latino" tvg-logo="https://cdn.m3u.cl/logo/913_Miami_TV_Latino.png", Miami TV Latino | US
+https://6478139b04f94cf6a3e52c06b84c8d48.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-latino/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="1264" tvg-name="Miami TV - Jenny Live" tvg-logo="https://cdn.m3u.cl/logo/1264_Miami_TV___Jenny_Live.png", Miami TV - Jenny Live | US
+https://bdc8100df748400cabc7e133824c8ceb.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-jennylive/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="1263" tvg-name="Miami TV" tvg-logo="https://cdn.m3u.cl/logo/1263_Miami_TV.png", Miami TV | US
+https://59ec5453559f0.streamlock.net/LIVE1/smil:88964/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="917" tvg-name="Russian" tvg-logo="https://cdn.m3u.cl/logo/917_Russian.png", Russian | US
+https://live.adultiptv.net/russian.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="918" tvg-name="Pornstar" tvg-logo="https://cdn.m3u.cl/logo/918_Pornstar.png", Pornstar | US
+https://live.adultiptv.net/pornstar.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="919" tvg-name="MILF" tvg-logo="https://cdn.m3u.cl/logo/919_MILF.png", MILF | US
+https://live.adultiptv.net/milf.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="920" tvg-name="Hardcore" tvg-logo="https://cdn.m3u.cl/logo/920_Hardcore.png", Hardcore | US
+https://live.adultiptv.net/hardcore.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="921" tvg-name="Fetish" tvg-logo="https://cdn.m3u.cl/logo/921_Fetish.png", Fetish | US
+https://live.adultiptv.net/fetish.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="922" tvg-name="Compilation" tvg-logo="https://cdn.m3u.cl/logo/922_Compilation.png", Compilation | US
+https://live.adultiptv.net/compilation.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="923" tvg-name="Big Tits" tvg-logo="https://cdn.m3u.cl/logo/923_Big_Tits.png", Big Tits | US
+https://live.adultiptv.net/bigtits.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="930" tvg-name="Big Dick" tvg-logo="https://cdn.m3u.cl/logo/930_Big_Dick.png", Big Dick | US
+https://live.adultiptv.net/bigdick.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="931" tvg-name="Big Ass" tvg-logo="https://cdn.m3u.cl/logo/931_Big_Ass.png", Big Ass | US
+https://live.adultiptv.net/bigass.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="932" tvg-name="Anal" tvg-logo="https://cdn.m3u.cl/logo/932_Anal.png", Anal | US
+https://live.adultiptv.net/anal.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="933" tvg-name="Teen" tvg-logo="https://cdn.m3u.cl/logo/933_Teen.png", Teen | US
+https://live.adultiptv.net/teen.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="934" tvg-name="Latina" tvg-logo="https://cdn.m3u.cl/logo/934_Latina.png", Latina | US
+https://live.adultiptv.net/latina.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="935" tvg-name="Blonde" tvg-logo="https://cdn.m3u.cl/logo/935_Blonde.png", Blonde | US
+https://live.adultiptv.net/blonde.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="936" tvg-name="Brunette" tvg-logo="https://cdn.m3u.cl/logo/936_Brunette.png", Brunette | US
+https://live.adultiptv.net/brunette.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="937" tvg-name="Interracial" tvg-logo="https://cdn.m3u.cl/logo/937_Interracial.png", Interracial | US
+https://live.adultiptv.net/interracial.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="938" tvg-name="POV" tvg-logo="https://cdn.m3u.cl/logo/938_POV.png", POV | US
+https://live.adultiptv.net/pov.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="939" tvg-name="Blowjob" tvg-logo="https://cdn.m3u.cl/logo/939_Blowjob.png", Blowjob | US
+https://live.adultiptv.net/blowjob.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="940" tvg-name="Threesome" tvg-logo="https://cdn.m3u.cl/logo/940_Threesome.png", Threesome | US
+https://live.adultiptv.net/threesome.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="941" tvg-name="Rough" tvg-logo="https://cdn.m3u.cl/logo/941_Rough.png", Rough | US
+https://live.adultiptv.net/rough.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="942" tvg-name="Gangbang" tvg-logo="https://cdn.m3u.cl/logo/942_Gangbang.png", Gangbang | US
+https://live.adultiptv.net/gangbang.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="943" tvg-name="Live Cams" tvg-logo="https://cdn.m3u.cl/logo/943_Live_Cams.png", Live Cams | US
+https://live.adultiptv.net/livecams.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="944" tvg-name="Cuckold" tvg-logo="https://cdn.m3u.cl/logo/944_Cuckold.png", Cuckold | US
+https://live.adultiptv.net/cuckold.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="945" tvg-name="Lesbian" tvg-logo="https://cdn.m3u.cl/logo/945_Lesbian.png", Lesbian | US
+https://live.adultiptv.net/lesbian.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="成人" tvg-id="946" tvg-name="Gay" tvg-logo="https://cdn.m3u.cl/logo/946_Gay.png", Gay | US
+https://live.adultiptv.net/gay.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="" tvg-name="Live Cams" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Live Cams
+http://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MILF" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",MILF
+http://cdn.adultiptv.net/milf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Big Dick" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Big Dick
+http://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Big Tits" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Big Tits
+http://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fetish" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Fetish
+http://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pornstar" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Pornstar
+http://cdn.adultiptv.net/pornstar.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Big Ass" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Big Ass
+http://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Interracial" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Interracial
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Latina" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Latina
+http://cdn.adultiptv.net/latina.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POV" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",POV
+http://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Blowjob" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Blowjob
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hardcore" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Hardcore
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cuckold" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Cuckold
+http://cdn.adultiptv.net/cuckold.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Threesome" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Threesome
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Russian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Russian
+http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Lesbian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Lesbian
+http://cdn.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rough" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Rough
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gangbang" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Gangbang
+http://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Anal" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Anal
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Compilation" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Compilation
+http://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brunette" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Brunette
+http://cdn.adultiptv.net/brunette.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Blonde" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Blonde
+http://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gay" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Gay
+http://cdn.adultiptv.net/gay.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Asian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Asian
+http://cdn.adultiptv.net/asian.m3u8
+#EXTINF:-1 group-title="成人",Playlist update: 2026-11-11 05:46:38
+https://live.mycamtv.com/milf.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Mature
+https://live.mycamtv.com/bigtits.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Arab Girls
+https://live.mycamtv.com/arab.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Ebony Girls
+https://live.mycamtv.com/ebony.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Asian Girls
+https://live.mycamtv.com/asian.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Brunette Girls
+https://live.mycamtv.com/brunette.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Latina Girls
+https://live.mycamtv.com/latina.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV White Girls
+https://live.mycamtv.com/white.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Blonde Girls
+https://live.mycamtv.com/blonde.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Anal
+https://live.mycamtv.com/anal.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Big Ass Girls
+https://live.mycamtv.com/bigass.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Girls Squirt
+https://live.mycamtv.com/squirt.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Skinny Girls
+https://live.mycamtv.com/skinny.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Medium Girls
+https://live.mycamtv.com/medium.m3u8
+#EXTINF:0 group-title="成人" tvg-logo="https://github.com/starottbdofficial/ibstv_01610598422/blob/main/20260902_045900.png?raw=true",MyCamTV Blowjob
+https://live.mycamtv.com/blowjob.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Live Cams" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Live Cams
+https://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net MILF" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net MILF
+https://cdn.adultiptv.net/milf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Big Dick" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Big Dick
+https://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Big Tits" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Big Tits
+https://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Fetish" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Fetish
+https://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Pornstar" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Pornstar
+https://cdn.adultiptv.net/pornstar.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Big Ass" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Big Ass
+https://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Interracial" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Interracial
+https://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Latina" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Latina
+https://cdn.adultiptv.net/latina.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net POV" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net POV
+https://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Blowjob" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Blowjob
+https://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Hardcore" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Hardcore
+https://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Cuckold" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Cuckold
+https://cdn.adultiptv.net/cuckold.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Threesome" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Threesome
+https://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Russian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Russian
+https://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Lesbian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Lesbian
+https://cdn.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Rough" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Rough
+https://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Gangbang" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Gangbang
+https://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Anal" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Anal
+https://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Compilation" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Compilation
+https://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Brunette" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Brunette
+https://cdn.adultiptv.net/brunette.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Blonde" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Blonde
+https://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Gay" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Gay
+https://cdn.adultiptv.net/gay.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Asian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·XXX",AdultIPTV.net Asian
+https://cdn.adultiptv.net/asian.m3u8
+#EXTINF:-1 group-title="成人·成人",Brazzers
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Desire
+http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Dorcel
+http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Eroxxx
+http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Extasy
+http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Erox HD
+http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Leo HD
+http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Reality Kings HD
+http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="成人·成人",Playboy
+http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Teen" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·成人频道",Teen
+http://cdn.adultiptv.net/teen.m3u8
+#EXTINF:0, tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREBiSUXjULWkg9ugs9mSztJg9uuUd3g9QCgHjl1ttF2kgi9CollR2tN6aXMczPlMl_0To&usqp=CAU" tvg-name="Playboy (+18) | HD"  group-title="成人·+18",Playboy (+18) | HD
+https://edge3.prepro.cvattv.com.ar/live/vod/Playboy/SA_Live_WebVTT_FTA/Playboy.m3u8
+#EXTINF:0,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Old_Canal_Venus_logo.svg/2560px-Old_Canal_Venus_logo.svg.png" tvg-name="VENUS - USA (+18) | HD"  group-title="成人·+18",VENUS - USA (+18) | HD
+https://edge4-sl.cvattv.com.ar/live/c6eds/Venus/SA_SAGEMCOM/Venus.m3u8
+#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="A3BIKINI - USA (+18) | HD"  group-title="成人·+18",A3BIKINI - USA (+18) | HD
+https://vcnbikininetwork.teleosmedia.com/stream/bikininetwork/a3bikini/seglist_720p.m3u8
+#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV MIDNIGHT SECRETS  - USA (+18) | HD"  group-title="成人·+18",FASHION TV MIDNIGHT SECRETS - USA (+18) | HD
+https://fash1043.cloudycdn.services/slive/ftv_midnite_secrets_adaptive.smil/chunklist_b1300000_t64MzYwcA==.m3u8
+#EXTINF:0, tvg-logo="https://i.postimg.cc/NGKPwybC/A3-BIKINI-MODIFICADA.png" tvg-name="FASHION TV  - USA (+18) | HD"  group-title="成人·+18",FASHION TV - USA (+18) | HD
+https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/playlist.m3u8
+#EXTINF:0, tvg-logo="https://vivaespaña.tv/user/live-tv/miamitv-latino/31" tvg-name="MIAMI TV - USA (+18) | HD"  group-title="成人·+18",MIAMI TV - USA (+18) | HD
+https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Teen Girls
+http://live.mycamtv.com/teen.m3u8
+#EXTINF:0,MyCamTV group-title="成人" MILF
+http://live.mycamtv.com/milf.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Young Girls
+http://live.mycamtv.com/young.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Mature
+http://live.mycamtv.com/bigtits.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Arab Girls
+http://live.mycamtv.com/arab.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Ebony Girls
+http://live.mycamtv.com/ebony.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Asian Girls
+http://live.mycamtv.com/asian.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Brunette Girls
+http://live.mycamtv.com/brunette.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Latina Girls
+http://live.mycamtv.com/latina.m3u8
+#EXTINF:0,MyCamTV group-title="成人" White Girls
+http://live.mycamtv.com/white.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Blonde Girls
+http://live.mycamtv.com/blonde.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Anal
+http://live.mycamtv.com/anal.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Big Ass Girls
+http://live.mycamtv.com/bigass.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Girls Squirt
+http://live.mycamtv.com/squirt.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Skinny Girls
+http://live.mycamtv.com/skinny.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Medium Girls
+http://live.mycamtv.com/medium.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Blowjob
+http://live.mycamtv.com/blowjob.m3u8
+#EXTINF:-1 tvg-id="chinese" group-title="成人·cn",tvg-logo="https://adultiptv.net/livecams/image.php?id=sc_153140903",Nicole77-baby
+https://adultiptv.net/livecams/stream.php?id=sc_153140903
+#EXTINF:-1 tvg-id="" tvg-name="Teen" tvg-language="cn" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人·cn",Teen
+http://live.adultiptv.net/teen.m3u8
+#EXTINF:0 group-title="成人·cn" tvg-id="3194" tvg-logo="http://epg.it999.ru/img/3194.png" tvg-rec="0",Japan HDV
+http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6225/index.m3u8
+#EXTINF:0 group-title="成人·cn" tvg-id="3199" tvg-logo="http://epg.it999.ru/img/3199.png" tvg-rec="0",Little Asians HD
+http://he11o.akadatel.com/iptv/NSZN5B863V6Z9K/6230/index.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Teen Girls
+https://fasterwebtv.com/stream0.m3u8
+#EXTINF:0,MyCamTV group-title="成人" MILF
+https://fasterwebtv.com/stream1.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Young Girls
+https://fasterwebtv.com/stream2.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Mature
+https://fasterwebtv.com/stream3.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Arab Girls
+https://fasterwebtv.com/stream4.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Ebony Girls
+https://fasterwebtv.com/stream5.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Asian Girls
+https://fasterwebtv.com/stream6.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Brunette Girls
+https://fasterwebtv.com/stream7.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Latina Girls
+https://fasterwebtv.com/stream8.m3u8
+#EXTINF:0,MyCamTV group-title="成人" White Girls
+https://fasterwebtv.com/stream9.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Blonde Girls
+https://fasterwebtv.com/stream10.m3u8
+#EXTINF:0,XXX group-title="成人" Live Cams
+https://fasterwebtv.com/livecams.m3u8
+#EXTINF:0,XXX group-title="成人" MILF
+https://fasterwebtv.com/milf.m3u8
+#EXTINF:0,XXX group-title="成人" Big Dick
+https://fasterwebtv.com/bigdick.m3u8
+#EXTINF:0,XXX group-title="成人" Big Tits
+https://fasterwebtv.com/bigtits.m3u8
+#EXTINF:0,XXX group-title="成人" Fetish
+https://fasterwebtv.com/fetish.m3u8
+#EXTINF:0,XXX group-title="成人" Pornstar
+https://fasterwebtv.com/pornstar.m3u8
+#EXTINF:0,XXX group-title="成人" Big Ass
+https://fasterwebtv.com/bigass.m3u8
+#EXTINF:0,XXX group-title="成人" Interracial
+https://fasterwebtv.com/interracial.m3u8
+#EXTINF:0,XXX group-title="成人" Latina
+https://fasterwebtv.com/latina.m3u8
+#EXTINF:0,XXX group-title="成人" POV
+https://fasterwebtv.com/pov.m3u8
+#EXTINF:0,XXX group-title="成人" Blowjob
+https://fasterwebtv.com/blowjob.m3u8
+#EXTINF:0,XXX group-title="成人" Teen
+https://fasterwebtv.com/teen.m3u8
+#EXTINF:0,XXX group-title="成人" Hardcore
+https://fasterwebtv.com/hardcore.m3u8
+#EXTINF:0,XXX group-title="成人" Cuckold
+https://fasterwebtv.com/cuckold.m3u8
+#EXTINF:0,XXX group-title="成人" Threesome
+https://fasterwebtv.com/threesome.m3u8
+#EXTINF:0,XXX group-title="成人" Russian
+https://fasterwebtv.com/russian.m3u8
+#EXTINF:0,XXX group-title="成人" Lesbian
+https://fasterwebtv.com/lesbian.m3u8
+#EXTINF:0,XXX group-title="成人" Rough
+https://fasterwebtv.com/rough.m3u8
+#EXTINF:0,XXX group-title="成人" Gangbang
+https://fasterwebtv.com/gangbang.m3u8
+#EXTINF:0,XXX group-title="成人" Anal
+https://fasterwebtv.com/anal.m3u8
+#EXTINF:0,XXX group-title="成人" Compilation
+https://fasterwebtv.com/compilation.m3u8
+#EXTINF:0,XXX group-title="成人" Brunette
+https://fasterwebtv.com/brunette.m3u8
+#EXTINF:0,XXX group-title="成人" Blonde
+https://fasterwebtv.com/blonde.m3u8
+#EXTINF:0,XXX group-title="成人" Gay
+https://fasterwebtv.com/gay.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Teen Girls
+https://live.mycamtv.com/teen.m3u8
+#EXTINF:0,MyCamTV group-title="成人" Young Girls
+https://live.mycamtv.com/young.m3u8
+#EXTINF:0,XXX group-title="成人" Live Cams
+http://play.iptvxxx.net/livecams.m3u8
+#EXTINF:0,XXX group-title="成人" MILF
+http://play.iptvxxx.net/milf.m3u8
+#EXTINF:0,XXX group-title="成人" Big Dick
+http://play.iptvxxx.net/bigdick.m3u8
+#EXTINF:0,XXX group-title="成人" Big Tits
+http://play.iptvxxx.net/bigtits.m3u8
+#EXTINF:0,XXX group-title="成人" Fetish
+http://play.iptvxxx.net/fetish.m3u8
+#EXTINF:0,XXX group-title="成人" Pornstar
+http://play.iptvxxx.net/pornstar.m3u8
+#EXTINF:0,XXX group-title="成人" Big Ass
+http://play.iptvxxx.net/bigass.m3u8
+#EXTINF:0,XXX group-title="成人" Interracial
+http://play.iptvxxx.net/interracial.m3u8
+#EXTINF:0,XXX group-title="成人" Latina
+http://play.iptvxxx.net/latina.m3u8
+#EXTINF:0,XXX group-title="成人" POV
+http://play.iptvxxx.net/pov.m3u8
+#EXTINF:0,XXX group-title="成人" Blowjob
+http://play.iptvxxx.net/blowjob.m3u8
+#EXTINF:0,XXX group-title="成人" Teen
+http://play.iptvxxx.net/teen.m3u8
+#EXTINF:0,XXX group-title="成人" Hardcore
+http://play.iptvxxx.net/hardcore.m3u8
+#EXTINF:0,XXX group-title="成人" Cuckold
+http://play.iptvxxx.net/cuckold.m3u8
+#EXTINF:0,XXX group-title="成人" Threesome
+http://play.iptvxxx.net/threesome.m3u8
+#EXTINF:0,XXX group-title="成人" Russian
+http://play.iptvxxx.net/russian.m3u8
+#EXTINF:0,XXX group-title="成人" Lesbian
+http://play.iptvxxx.net/lesbian.m3u8
+#EXTINF:0,XXX group-title="成人" Rough
+http://play.iptvxxx.net/rough.m3u8
+#EXTINF:0,XXX group-title="成人" Gangbang
+http://play.iptvxxx.net/gangbang.m3u8
+#EXTINF:0,XXX group-title="成人" Anal
+http://play.iptvxxx.net/anal.m3u8
+#EXTINF:0,XXX group-title="成人" Compilation
+http://play.iptvxxx.net/compilation.m3u8
+#EXTINF:0,XXX group-title="成人" Brunette
+http://play.iptvxxx.net/brunette.m3u8
+#EXTINF:0,XXX group-title="成人" Blonde
+http://play.iptvxxx.net/blonde.m3u8
+#EXTINF:0,XXX group-title="成人" Gay
+http://play.iptvxxx.net/gay.m3u8

@@ -53,12 +53,6 @@ https://live.adultiptv.net/russian.m3u8?PlaylistM3UCL
 https://live.adultiptv.net/teen.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="🔞成人频道" tvg-id="940" tvg-name="Threesome" tvg-logo="https://cdn.m3u.cl/logo/940_Threesome.png", Threesome | US
 https://live.adultiptv.net/threesome.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Big Tits
-http://live.redtraffic.xyz/bigtits.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Cuckold
-http://live.redtraffic.xyz/cuckold.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Hardcore
-http://live.redtraffic.xyz/hardcore.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Anal" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",AdultIPTV.net Anal
 https://cdn.adultiptv.net/anal.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Asian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",AdultIPTV.net Asian
@@ -379,6 +373,12 @@ http://play.iptvxxx.net/teen.m3u8
 https://fasterwebtv.com/threesome.m3u8
 #EXTINF:0,XXX group-title="🔞成人频道" Threesome
 http://play.iptvxxx.net/threesome.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Big Tits
+http://live.redtraffic.xyz/bigtits.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Cuckold
+http://live.redtraffic.xyz/cuckold.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Hardcore
+http://live.redtraffic.xyz/hardcore.m3u8
 #EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Extasy
 http://85.11.144.9:50999/43
 #EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Кино 18+

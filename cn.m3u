@@ -207,6 +207,8 @@ http://47.97.252.137/cdnv2/m-chcjt.m3u8
 http://47.99.202.156:8018/daili/chcjt.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="🇨🇳央视频道",CHC家庭影院
 http://47.99.202.156:8018/tvlive/chcjt.m3u8?node=1
+#EXTINF:-1 x-src="445569" group-title="🇨🇳央视频道",CHC家庭影院
+http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="🇨🇳央视频道",CHC影迷电影
 http://47.97.252.137/cdnv2/m-chchd.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="🇨🇳央视频道",CHC影迷电影
@@ -849,6 +851,8 @@ http://47.99.202.156:8018/daili/hbzh.m3u8?v=1111vvw&line=0
 https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_2675.m3u8?auth_key=3341354196-0-0-4f57d23b9b993662753a7fcc254d244d&extra_key=DvfpyLJ32Vv8klXZFfP-IuLn8RqvXLeY1cyJjgBe8SL4ayNpI7gvFlgroM_-85oAJpNCVJbKFDvFkEhrbok3c1x_3s0yqt_jYRqUczWbiRGefRfLwgZaPDbUv0FS0c4Li6h03g-xAkuRHmAGMLa2n144WBXri9f7s2VqOvjmPjU
 #EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E9%BA%BB%E5%9F%8E%E7%BB%BC%E5%90%88.png" group-title="🇨🇳湖北频道",麻城综合
 https://video.yscxy.cn:8888/mctv1.m3u8
+#EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%9C%E6%98%8C%E7%BB%BC%E5%90%88.png" group-title="🇨🇳湖北频道",宜昌综合
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="🇨🇳河南频道",文物宝库
 http://47.99.202.156:8018/daili/hawwbk.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="河南乡村" group-title="🇨🇳河南频道",河南乡村
@@ -989,6 +993,8 @@ https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
 https://play.psrmt.cn/live/ZYADBGLP_C0/playlist.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳四川频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E8%8D%A3%E5%8E%BF%E7%BB%BC%E5%90%88.png" group-title="🇨🇳四川频道",荣县综合
 https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
+#EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%BE%B7%E6%A0%BC%E7%BB%BC%E5%90%88.png" group-title="🇨🇳四川频道",德格综合
+http://dgfile.ganzitv.com/nmip-media/channellive/channel101955/playlist.m3u8
 #EXTINF:-1 tvg-name="山东体育休闲" group-title="🇨🇳山东频道",山东体育休闲
 http://47.99.202.156:8018/daili/sdty.m3u8?v=1111vvw&line=0
 #EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="🇨🇳山东频道",山东体育休闲
@@ -1223,6 +1229,8 @@ http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
 http://live.jinnews.com.cn/ggpd/sd/live.m3u8
 #EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%A4%AA%E8%B0%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="🇨🇳山西频道",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%AF%E7%95%99%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="🇨🇳山西频道",屯留综合频道
+https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
 #EXTINF:-1 tvg-name="西安丝路频道" group-title="🇨🇳陕西频道",西安丝路频道
 http://47.99.202.156:8018/daili/snxatv5.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="西安商务资讯" group-title="🇨🇳陕西频道",西安商务资讯
@@ -1249,8 +1257,6 @@ http://47.99.202.156:8018/daili/sntv8.m3u8?v=1111vvw&line=0
 http://47.99.202.156:8018/daili/sntv2.m3u8?v=1111vvw&line=0
 #EXTINF:-1 tvg-name="陕西银龄频道" group-title="🇨🇳陕西频道",陕西银龄频道
 http://47.99.202.156:8018/daili/sntv3.m3u8?v=1111vvw&line=0
-#EXTINF:-1 x-orig-group="🇨🇳陕西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%92%B8%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="🇨🇳陕西频道",咸阳综合频道
-https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d
 #EXTINF:-1 group-title="🇨🇳青海频道" catchup="none",格尔木新闻综合
 https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
 #EXTINF:-1 tvg-name="西宁新闻综合" group-title="🇨🇳青海频道",西宁新闻综合
@@ -1723,6 +1729,10 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
 #EXTINF:-1 group-title="🌍国际频道",France 24 Français
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5TayNamBo.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dd/VTV5_T%C3%A2y_Nam_B%E1%BB%99.webp" group-title="🌍国际频道",越南电视台5台西南部 (1080p)
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5TayNguyen.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Logo_m%E1%BB%9Bi_2026.webp" group-title="🌍国际频道",越南电视台5台西原 (1080p)
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
 #EXTINF:-1 group-title="🎞️影视频道",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 group-title="🎞️影视频道",China Travel
@@ -1809,14 +1819,16 @@ https://video10.qtv.com.cn/sxt2/manifest.m3u8
 https://nklive2.nbs.cn/hls/e75a4b63-c05f-49c1-9d53-9c24c09107de/index.m3u8
 #EXTINF:-1 x-src="wanyuan" tvg-id="AngelTV.in@Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="其他",Angel TV Chinese (720p)
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%B1%AF%E7%95%99%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="🇨🇳山西频道",屯留综合频道
-https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
-#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5TayNamBo.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dd/VTV5_T%C3%A2y_Nam_B%E1%BB%99.webp" group-title="🌍国际频道",越南电视台5台西南部 (1080p)
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
-#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5TayNguyen.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Logo_m%E1%BB%9Bi_2026.webp" group-title="🌍国际频道",越南电视台5台西原 (1080p)
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
-#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/VTV5_logo_2025.png" group-title="🌍国际频道",越南电视台5台 (720p)
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%87%E8%8D%A3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="🇨🇳山西频道",万荣综合频道
+http://60.222.246.220:19433/hls1.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B6%E5%85%B3%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="🇨🇳山西频道",壶关电视台
+http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%A4%E5%8E%BF%E7%BB%BC%E5%90%88.png" group-title="🇨🇳山西频道",古县综合
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳安徽频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E9%A9%AC%E9%9E%8D%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="🇨🇳安徽频道",马鞍山新闻综合
+https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
+#EXTINF:-1 x-orig-group="🇨🇳安徽频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E9%A9%AC%E9%9E%8D%E5%B1%B1%E7%A7%91%E6%95%99%E7%94%9F%E6%B4%BB.png" group-title="🇨🇳安徽频道",马鞍山科教生活
+https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
 #EXTINF:-1 x-orig-group="☘️陕西频道" x-src="445569" tvg-name="长影频道" tvg-logo="https://live.fanmingming.cn/tv/长影频道.png" group-title="☘️陕西频道",长影频道
 http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳央卫视频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/CCTV12.png" group-title="🇨🇳央卫视频道",CCTV12
@@ -1947,20 +1959,18 @@ http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
 http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 #EXTINF:-1 x-src="445569" tvg-id="南国都市" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/南国都市4K.png" group-title="4K频道",南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 x-orig-group="🇨🇳北京频道" x-src="wanyuan" tvg-name="北京新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/北京新闻.png" group-title="♻️待复活",北京新闻
+http://iptv.huuc.edu.cn/hls/btv9hd.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳陕西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%92%B8%E9%98%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="♻️待复活",咸阳综合频道
+https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d
+#EXTINF:-1 x-orig-group="🇨🇳青海频道" group-title="♻️待复活",西宁新闻综合
+https://liveout.xntv.tv/a65jur/96iln2.m3u8
+#EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV5.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/VTV5_logo_2025.png" group-title="♻️待复活",越南电视台5台 (720p)
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳浙江频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%B7%9E%E6%96%87%E5%8C%96%E5%A8%B1%E4%B9%90.png" group-title="♻️待复活",湖州文化娱乐
 http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
 #EXTINF:-1 x-orig-group="🇨🇳浙江频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E4%BD%99%E6%9D%AD%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="♻️待复活",余杭综合频道
 https://29371.hlsplay.aodianyun.com/lms_29371/slow_channel_master_seat_1445826801.m3u8?auth_key=3300411293-0-0-273f15e1d217965ba192be222ea38b2d&extra_key=V8uEmh_EXr1eVHhCsqQdCb2KQpy3kbF4Lfrf1S8rAZfBbea83rMZ6uqfZL74iDr9sfX_YL2E_25HrvU_mbtZh3ifdtd3R0IP_tWpoeTaMP3EUgp-m3whWwmoBhHzmq7QlJkExjuwjfwj_lLUpyUtp6oiMrocqaUoGIgnjsNh9WM
-#EXTINF:-1 x-orig-group="🇨🇳北京频道" x-src="wanyuan" tvg-name="北京新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/北京新闻.png" group-title="♻️待复活",北京新闻
-http://iptv.huuc.edu.cn/hls/btv9hd.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%87%E8%8D%A3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="♻️待复活",万荣综合频道
-http://60.222.246.220:19433/hls1.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳青海频道" group-title="♻️待复活",西宁新闻综合
-https://liveout.xntv.tv/a65jur/96iln2.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%A3%B6%E5%85%B3%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="♻️待复活",壶关电视台
-http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%A4%E5%8E%BF%E7%BB%BC%E5%90%88.png" group-title="♻️待复活",古县综合
-https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E6%80%80%E4%BB%81%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png" group-title="♻️待复活",怀仁综合频道
 http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳山西频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E5%B7%A6%E4%BA%91%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="♻️待复活",左云电视台
@@ -1971,10 +1981,6 @@ https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e
 https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8
 #EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV7.vn@HD" tvg-logo="https://i.ibb.co/Q3twkrbY/IMG-2681.webp" group-title="♻️待复活",越南电视台7台 (720p)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳安徽频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E9%A9%AC%E9%9E%8D%E5%B1%B1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="♻️待复活",马鞍山新闻综合
-https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
-#EXTINF:-1 x-orig-group="🇨🇳安徽频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%E9%A9%AC%E9%9E%8D%E5%B1%B1%E7%A7%91%E6%95%99%E7%94%9F%E6%B4%BB.png" group-title="♻️待复活",马鞍山科教生活
-https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
 #EXTINF:-1 x-orig-group="🇨🇳青海频道" group-title="♻️待复活" catchup="none",海东综合频道
 https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
 #EXTINF:-1 x-orig-group="🌍国际频道" tvg-id="VTV10.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/VTV10_logo_2026.png/960px-VTV10_logo_2026.png" group-title="♻️待复活",越南电视台10台 (720p)

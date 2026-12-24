@@ -463,10 +463,10 @@ http://149.100.11.252:8000/play/a065/index.m3u8
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 x-src="445569" group-title="⚽体育频道",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Sportitalia%20Solocalcio.png" group-title="⚽体育频道",Sportitalia Solocalcio
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Oman%20Sports%20TV.png" group-title="⚽体育频道",Oman Sports TV
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Setanta%20Sports%2B%20Georgia.png" group-title="⚽体育频道",Setanta Sports+ Georgia
+http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 group-title="🎞️影视频道",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 group-title="🎞️影视频道",Documentary+
@@ -629,20 +629,20 @@ https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
 https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese (720p)" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="其他",Angel TV Chinese (720p)
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Setanta%20Sports%2B%20Georgia.png" group-title="⚽体育频道",Setanta Sports+ Georgia
-http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/HTVC%20Movies.png" group-title="🎞️影视频道",HTVC Movies
+https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="wanyuan" tvg-id="CCTV1.cn@HD" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="🇨🇳央卫视频道❶",CCTV-1 HD (1080p)
+http://69.30.245.50/live/cctv1.m3u8
+#EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Sportitalia%20Solocalcio.png" group-title="♻️待复活",Sportitalia Solocalcio
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="wanyuan" group-title="♻️待复活",Love Nature 4K
+https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
 #EXTINF:-1 x-orig-group="🌍国际频道" x-src="445569" tvg-name="ABC News Live" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/tv-logos/main/countries/united-states/abc-news-live-hz-us.png" group-title="♻️待复活",ABC News Live
 https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
 #EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Sportivnyy.png" group-title="♻️待复活",Sportivnyy
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Win%2B%20Futbol.png" group-title="♻️待复活",Win+ Futbol
 http://181.78.12.119:16123/play/ch19/index.m3u8
-#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="wanyuan" group-title="♻️待复活",Love Nature 4K
-https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
-#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/HTVC%20Movies.png" group-title="♻️待复活",HTVC Movies
-https://dethich.pw/htvcphim/index.m3u8
-#EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="wanyuan" tvg-id="CCTV1.cn@HD" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="♻️待复活",CCTV-1 HD (1080p)
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="wanyuan" tvg-id="CCTV4K.cn@HD" tvg-logo="https://i.imgur.com/fxusYlX.png" group-title="♻️待复活",CCTV-4K HD (1080p)
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="wanyuan" tvg-id="CCTV13.cn@HD" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="♻️待复活",CCTV-13 HD (1080p)

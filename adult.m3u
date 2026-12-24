@@ -53,12 +53,6 @@ https://live.adultiptv.net/russian.m3u8?PlaylistM3UCL
 https://live.adultiptv.net/teen.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="🔞成人频道" tvg-id="940" tvg-name="Threesome" tvg-logo="https://cdn.m3u.cl/logo/940_Threesome.png", Threesome | US
 https://live.adultiptv.net/threesome.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Big Tits
-http://live.redtraffic.xyz/bigtits.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Cuckold
-http://live.redtraffic.xyz/cuckold.m3u8
-#EXTINF:-1 group-title="🔞成人频道",Adult IPTV Hardcore
-http://live.redtraffic.xyz/hardcore.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Anal" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",AdultIPTV.net Anal
 https://cdn.adultiptv.net/anal.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AdultIPTV.net Asian" tvg-language="English" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="🔞成人频道",AdultIPTV.net Asian
@@ -381,10 +375,16 @@ https://fasterwebtv.com/threesome.m3u8
 http://play.iptvxxx.net/threesome.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SunBeach TV" tvg-language="English" tvg-logo="https://static-ca-cdn.eporner.com/gallery/Ai/Y2/6hpCGdRY2Ai/91350-sex-on-the-beach.jpg" group-title="🔞成人频道",SunBeach TV
 https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="🔞成人频道",Кино 18+
+https://autopilot.catcast.tv/content/40381/index.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Big Tits
+http://live.redtraffic.xyz/bigtits.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Cuckold
+http://live.redtraffic.xyz/cuckold.m3u8
+#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Adult IPTV Hardcore
+http://live.redtraffic.xyz/hardcore.m3u8
 #EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Extasy
 http://85.11.144.9:50999/43
-#EXTINF:-1 x-orig-group="🔞成人频道" group-title="♻️待复活",Кино 18+
-https://autopilot.catcast.tv/content/40381/index.m3u8
 #EXTINF:-1 x-orig-group="🔞成人频道" tvg-id="" tvg-name="Hustler HD" tvg-language="English" tvg-logo="https://hotelki.tv/images/hustler-hd.png" group-title="♻️待复活",Hustler HD
 https://tvcdnpotok.com/PBN79yow9IeVumhGWdRs6A/10/1794519557/index.m3u8
 #EXTINF:-1 x-orig-group="🔞成人频道" tvg-id="" tvg-name="Oh Ah HD" tvg-language="English" tvg-logo="https://hotelki.tv/images/oh-ah-hd.png" group-title="♻️待复活",Oh Ah HD

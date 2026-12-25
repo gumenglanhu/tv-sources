@@ -627,16 +627,16 @@ https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
 https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese (720p)" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="其他",Angel TV Chinese (720p)
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Sportitalia%20Solocalcio.png" group-title="⚽体育频道",Sportitalia Solocalcio
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
-#EXTINF:-1 x-orig-group="🇰🇷韩国频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%EC%95%84%EB%A6%AC%EB%9E%91TV.png" group-title="♻️待复活",아리랑TV
+#EXTINF:-1 x-orig-group="🇰🇷韩国频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/%EC%95%84%EB%A6%AC%EB%9E%91TV.png" group-title="🇰🇷韩国频道",아리랑TV
 https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
-#EXTINF:-1 x-orig-group="🌍国际频道" x-src="445569" group-title="♻️待复活",Bloomberg Asia
+#EXTINF:-1 x-orig-group="🌍国际频道" x-src="445569" group-title="🌍国际频道",Bloomberg Asia
 https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
+#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/HTVC%20Movies.png" group-title="🎞️影视频道",HTVC Movies
+https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 x-orig-group="⚽体育频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/Sportitalia%20Solocalcio.png" group-title="♻️待复活",Sportitalia Solocalcio
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 x-orig-group="🎞️影视频道" x-src="wanyuan" group-title="♻️待复活",Love Nature 4K
 https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
-#EXTINF:-1 x-orig-group="🎞️影视频道" x-src="445569" tvg-logo="https://epg.112114.xyz/logo/HTVC%20Movies.png" group-title="♻️待复活",HTVC Movies
-https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 x-orig-group="🇨🇳央卫视频道❶" x-src="wanyuan" tvg-id="CCTV1.cn@HD" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="♻️待复活",CCTV-1 HD (1080p)
 http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 x-orig-group="🌍国际频道" x-src="445569" tvg-name="ABC News Live" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/tv-logos/main/countries/united-states/abc-news-live-hz-us.png" group-title="♻️待复活",ABC News Live
